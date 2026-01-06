@@ -147,12 +147,12 @@ Kosten-ai-frontend/
 
 ### Verfügbare Scripts
 
-| Script | Beschreibung |
-|--------|--------------|
-| `npm run dev` | Startet Entwicklungsserver |
-| `npm run build` | Erstellt Production Build |
+| Script            | Beschreibung                   |
+|-------------------|--------------------------------|
+| `npm run dev`     | Startet Entwicklungsserver     |
+| `npm run build`   | Erstellt Production Build      |
 | `npm run preview` | Vorschau des Production Builds |
-| `npm run lint` | Lint-Prüfung |
+| `npm run lint`    | Lint-Prüfung                   |
 
 ### Code-Struktur & Best Practices
 
@@ -372,15 +372,6 @@ if (import.meta.env.DEV) {
 npm run build
 ```
 
-### Deployment-Optionen
-- **Vercel**: `vercel --prod`
-- **Netlify**: Drag & Drop `dist/` Ordner
-- **Docker**: 
-```dockerfile
-FROM nginx:alpine
-COPY dist /usr/share/nginx/html
-```
-
 ### Umgebungsvariablen für Production
 ```env
 VITE_API_URL=https://api.kostenai.com/api
@@ -400,13 +391,6 @@ Empfohlene Tools:
 3. Tests schreiben
 4. Pull Request erstellen
 
-## 📄 Lizenz
-
-Dieses Projekt ist privat und nicht für die öffentliche Nutzung bestimmt.
-
-## 👥 Autoren
-
-KostenAI Development Team
 
 ## 🆘 Troubleshooting
 
@@ -430,8 +414,3 @@ localStorage.getItem('token')
 // Token manuell löschen
 localStorage.removeItem('token')
 ```
-
-## 📞 Support
-
-Bei Fragen oder Problemen wenden Sie sich an das Entwicklungsteam.
-
